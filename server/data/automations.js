@@ -1,0 +1,6 @@
+const automations = [
+  { id: 'send_email', label: 'Send Email', params: ['to', 'subject'] },
+  { id: 'generate_doc', label: 'Generate Document', params: ['template', 'recipient'] }
+];
+
+module.exports = { automations };
